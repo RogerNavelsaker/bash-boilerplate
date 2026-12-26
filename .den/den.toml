@@ -1,0 +1,3 @@
+name = "bash-boilerplate"
+include = ["/workspace/common/main"]
+packages = ["nx.curl"]
