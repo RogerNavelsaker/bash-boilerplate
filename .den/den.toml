@@ -1,3 +1,6 @@
 name = "bash-boilerplate"
-include = ["/workspace/common/main"]
+include = ["/workspace/common/main", "hub.shell"]
 packages = ["nx.curl"]
+
+[envs]
+hub = "github:RogerNavelsaker/denhub"
